@@ -1,0 +1,33 @@
+LibreCircuit
+============
+
+Copyright (c) 2024-2026 Sébastien Canet / A-S-T-U-C-E
+
+This product is the simulation / circuit core extracted from HackCable:
+  https://github.com/A-S-T-U-C-E/HackCable
+Canonical repository:
+  https://github.com/A-S-T-U-C-E/LibreCircuit
+
+License
+-------
+LibreCircuit is licensed under the GNU Affero General Public License v3.0 or later
+(AGPL-3.0-or-later). See the file LICENSE.
+
+Third-party components (examples; not exhaustive)
+-------------------------------------------------
+- avr8js — MIT (Wokwi)
+- rp2040js — MIT (Wokwi)
+- pico-bootrom B1 dump (`src/bootrom-b1.ts`) — vendored from wokwi/rp2040js demo,
+  built from https://github.com/raspberrypi/pico-bootrom
+- intel-hex — its own license terms
+- buffer — its own license terms
+
+Network / SaaS (AGPL §13)
+-------------------------
+If you convey a modified version of LibreCircuit to users over a network,
+you must provide those users with a clear opportunity to receive the
+Corresponding Source of your modified version.
+
+Attribution
+-----------
+Retain this NOTICE, the LICENSE file, and copyright headers in source files.

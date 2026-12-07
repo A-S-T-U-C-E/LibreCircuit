@@ -1,0 +1,60 @@
+{
+  "name": "librecircuit",
+  "version": "0.10.4",
+  "description": "Noyau libre de simulation électronique (AVR/Mega ADC différentiel signé, worker exclusif, I²C/SPI/NeoPixel, snapshots, SD, physique, sondes, netlist) pour ateliers type HackCable / Wokwi / Kablix",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "icon": "media/logo.png",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "media",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "type-check": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test dist/netlist/netlist.test.js dist/bus/bus.test.js dist/physics/physics.test.js dist/pico-nano-pins.test.js dist/mega-avr.test.js dist/sim-worker.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/A-S-T-U-C-E/LibreCircuit.git"
+  },
+  "author": "Sébastien Canet / A-S-T-U-C-E",
+  "license": "AGPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/A-S-T-U-C-E/LibreCircuit/issues"
+  },
+  "homepage": "https://github.com/A-S-T-U-C-E/LibreCircuit#readme",
+  "keywords": [
+    "avr",
+    "avr8js",
+    "simulation",
+    "electronics",
+    "arduino",
+    "netlist"
+  ],
+  "dependencies": {
+    "avr8js": "^0.21.1",
+    "buffer": "^6.0.3",
+    "intel-hex": "^0.2.0",
+    "rp2040js": "^1.4.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.3",
+    "@types/node": "^26.6.6",
+    "lint": "^1.2.2",
+    "typescript": "7.0.2"
+  }
+}
